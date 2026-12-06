@@ -225,10 +225,13 @@ def store_assets(
         canvas.set_content(popup_canvas(backdrop, popup_png))
         canvas.wait_for_load_state()
         canvas.screenshot(path=output / "screenshot-4-popup.png")
-        canvas.set_viewport_size({"width": 440, "height": 280})
-        canvas.set_content(promo_tile())
-        canvas.wait_for_load_state()
-        canvas.screenshot(path=output / "promo-tile-440x280.png")
+        canvas.close()
+        # A fresh page: shrinking the 1280x800 canvas left stale tiles in the 440x280 capture.
+        tile = context.new_page()
+        tile.set_viewport_size({"width": 440, "height": 280})
+        tile.set_content(promo_tile())
+        tile.wait_for_load_state()
+        tile.screenshot(path=output / "promo-tile-440x280.png")
         context.close()
     typer.echo(f"Store assets at {output}")
 

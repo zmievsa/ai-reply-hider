@@ -31,7 +31,7 @@ are in `SUBMISSION_STATUS.md`.
 >
 > The only network request is downloading the public list from blockedforaireply.levels.io every six hours. The list is curated by its publisher; flags are judgment calls, not proof, so the popup lets you narrow it and the "Always show" list overrides it.
 >
-> AI Reply Hider is not affiliated with, endorsed by or sponsored by X Corp. or by the list's publisher.
+> AI Reply Hider is not affiliated with, endorsed by or sponsored by X Corp. or by the list's publisher. X is a trademark of X Corp.
 
 ## Chrome Web Store
 
