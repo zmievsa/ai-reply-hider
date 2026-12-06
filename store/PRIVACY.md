@@ -1,8 +1,8 @@
-# AI Reply Hider for X — Privacy policy
+# AI Reply Hider — Privacy policy
 
 Last updated: 2026-12-06
 
-AI Reply Hider for X does not collect, sell or share personal data.
+AI Reply Hider does not collect, sell or share personal data.
 
 **What it reads.** On x.com and twitter.com it reads the page you are viewing
 in your browser to find the handle of each post's author, and hides posts by

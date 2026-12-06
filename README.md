@@ -1,4 +1,4 @@
-# AI Reply Hider for X
+# AI Reply Hider
 
 A browser extension that hides posts and replies on x.com from accounts on
 Pieter Levels' [Blocked for AI Reply](https://blockedforaireply.levels.io/)

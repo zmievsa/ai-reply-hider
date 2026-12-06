@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "AI Reply Hider for X",
+  "name": "AI Reply Hider",
   "short_name": "AI Reply Hider",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Hides posts and replies from accounts on Pieter Levels' Blocked for AI Reply list. Nothing is blocked or muted.",
   "icons": {
     "16": "assets/icon16.png",

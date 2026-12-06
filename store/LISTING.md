@@ -5,7 +5,7 @@ are in `SUBMISSION_STATUS.md`.
 
 ## Shared copy
 
-**Name:** AI Reply Hider for X
+**Name:** AI Reply Hider
 
 **Short description / summary (≤132 characters):**
 
@@ -13,7 +13,7 @@ are in `SUBMISSION_STATUS.md`.
 
 **Detailed description:**
 
-> AI Reply Hider quietly removes posts and replies written by accounts on Pieter Levels' public Blocked for AI Reply list (blockedforaireply.levels.io), so reply threads read like conversations again.
+> AI Reply Hider quietly removes posts and replies on x.com written by accounts on Pieter Levels' public Blocked for AI Reply list (blockedforaireply.levels.io), so reply threads read like conversations again.
 >
 > What it does:
 >
@@ -84,7 +84,7 @@ no creditworthiness or lending use.
 - Support website: https://github.com/zmievsa/ai-reply-hider/issues (leave
   the support email empty)
 - License: MIT License
-- Privacy policy: paste `store/PRIVACY.md` (from "AI Reply Hider for X does not
+- Privacy policy: paste `store/PRIVACY.md` (from "AI Reply Hider does not
   collect" to the end)
 - Data collection: manifest declares `data_collection_permissions.required:
   ["none"]`

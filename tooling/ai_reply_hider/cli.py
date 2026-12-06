@@ -285,7 +285,7 @@ def promo_tile() -> str:
       svg {{ width: 72px; height: 72px; margin-bottom: 18px; }}
       h1 {{ margin: 0; font-size: 34px; line-height: 38px; letter-spacing: -.5px; }}
       p {{ margin: 10px 0 0; font-size: 17px; line-height: 22px; color: #8b98a5; }}
-    </style>{icon}<h1>AI Reply Hider</h1><p>Read reply threads on X without the AI replies.</p>"""
+    </style>{icon}<h1>AI Reply Hider</h1><p>Read reply threads without the AI replies.</p>"""
 
 
 if __name__ == "__main__":
