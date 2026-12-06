@@ -2,8 +2,8 @@
 
 | Store | Status |
 |---|---|
-| Chrome Web Store | Not submitted. Package, listing copy and images ready. |
-| Firefox Add-ons | Not submitted. Package lints clean with `web-ext lint`. |
+| Chrome Web Store | Not submitted (2026-12-06). Blocked: chrome-use can't drive the Chrome Web Store developer dashboard (it reports "The extensions gallery cannot be scripted"), so nothing was uploaded and RecommendLess was not confirmed on the dashboard. Stas signed in as zmievsa@gmail.com. Package `ai-reply-hider-chrome-0.1.0.zip` is built and checksum-verified. |
+| Firefox Add-ons | Submitted 2026-12-06, awaiting review (add-on slug `ai-reply-hider-for-x`, listed on the Developer Hub as "Awaiting Review"). Homepage, support website, privacy policy, reviewer notes, categories, MIT license and four captioned screenshots are set. Source code not requested (answered No). Developer Hub: `https://addons.mozilla.org/en-US/developers/addon/ai-reply-hider-for-x/`. |
 
 Decided (2026-12-04/06): publish under Stas's own name, repository public under
 the MIT license, privacy policy served from this repository, support through
