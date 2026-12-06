@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "AI Reply Hider for X",
+  "short_name": "AI Reply Hider",
+  "version": "0.1.0",
+  "description": "Hides posts and replies from accounts on Pieter Levels' Blocked for AI Reply list. Nothing is blocked or muted.",
+  "icons": {
+    "16": "assets/icon16.png",
+    "32": "assets/icon32.png",
+    "48": "assets/icon48.png",
+    "96": "assets/icon96.png",
+    "128": "assets/icon128.png"
+  },
+  "permissions": ["alarms", "storage"],
+  "host_permissions": ["https://blockedforaireply.levels.io/*"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "assets/icon16.png",
+      "32": "assets/icon32.png"
+    },
+    "default_popup": "src/popup.html",
+    "default_title": "AI Reply Hider"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://mobile.x.com/*",
+        "https://twitter.com/*",
+        "https://www.twitter.com/*",
+        "https://mobile.twitter.com/*"
+      ],
+      "js": ["src/core.js", "src/x-dom.js", "src/content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ai-reply-hider@zmievsa.github.io",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Reply Hider for X</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>AI Reply Hider</h1>
+      <label class="switch">
+        <input id="enabled" type="checkbox" />
+        <span>On</span>
+      </label>
+    </header>
+
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">List</h2>
+      <p id="list-summary" class="summary">Loading…</p>
+      <p id="list-error" class="error" hidden></p>
+      <button id="refresh" type="button">Update now</button>
+    </section>
+
+    <section aria-labelledby="tiers-heading">
+      <h2 id="tiers-heading">Hide accounts that are</h2>
+      <ul class="tiers">
+        <li><label><input type="checkbox" data-tier="confirmed" /> Confirmed by Levels <span class="count" data-count="confirmed"></span></label></li>
+        <li><label><input type="checkbox" data-tier="likely" /> Likely AI, not yet reviewed <span class="count" data-count="likely"></span></label></li>
+        <li><label><input type="checkbox" data-tier="blocked" /> Older blocks, not reviewed <span class="count" data-count="blocked"></span></label></li>
+        <li><label><input type="checkbox" data-tier="clankwall" /> Flagged only on Clankwall <span class="count" data-count="clankwall"></span></label></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="allow-heading">
+      <h2 id="allow-heading">Always show</h2>
+      <form id="allow-form">
+        <input id="allow-input" type="text" placeholder="@handle" autocomplete="off" spellcheck="false" aria-label="Handle to always show" />
+        <button type="submit">Add</button>
+      </form>
+      <p id="allow-empty" class="summary">Nobody yet. Use “Always show” on the page, or add a handle here.</p>
+      <ul id="allowlist" class="allowlist"></ul>
+    </section>
+
+    <footer>
+      <p>Posts are hidden only in this browser. Nobody is blocked, muted or reported.</p>
+      <p>List: <a id="list-link" target="_blank" rel="noopener">Blocked for AI Reply</a> by @levelsio. Not affiliated with X Corp.</p>
+    </footer>
+    <script src="core.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

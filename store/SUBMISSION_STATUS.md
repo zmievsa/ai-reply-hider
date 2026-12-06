@@ -1,0 +1,67 @@
+# Submission status
+
+| Store | Status |
+|---|---|
+| Chrome Web Store | Not submitted. Package, listing copy and images ready. |
+| Firefox Add-ons | Not submitted. Package lints clean with `web-ext lint`. |
+
+Decided (2026-12-04/06): publish under Stas's own name, repository public under
+the MIT license, privacy policy served from this repository, support through
+GitHub issues.
+
+## Steps for Stas
+
+Everything below needs Stas's own accounts; nothing was signed in to or created
+for him.
+
+1. Send the heads-up in [HEADS_UP_PIETER_LEVELS.md](HEADS_UP_PIETER_LEVELS.md).
+2. On the Mac, in this repository: `just store-release`. It runs `just check`
+   and writes `dist/store-release/` with `ai-reply-hider-chrome-0.1.0.zip`,
+   `ai-reply-hider-firefox-0.1.0.zip`, `ai-reply-hider-firefox-source-0.1.0.zip`
+   and `SHA256SUMS`.
+
+### Chrome Web Store
+
+3. Open the [developer dashboard](https://chrome.google.com/webstore/devconsole)
+   with the Google account to publish from. The first time, it asks you to
+   accept the developer agreement and pay a one-time registration fee.
+4. **Add new item** → upload `ai-reply-hider-chrome-0.1.0.zip`.
+5. **Store listing**: paste the description, category and language from
+   [LISTING.md](LISTING.md). Upload the four screenshots and the small promo
+   tile from `store/assets/` in the listed order. Set the homepage and
+   support URLs from LISTING.md.
+6. **Privacy**: paste the single purpose and each permission justification,
+   answer "No, I am not using remote code", tick only **Website content**,
+   tick the three certifications, and paste the privacy policy URL.
+7. **Distribution**: free, public (or unlisted for a first round), all regions.
+8. **Submit for review**.
+
+### Firefox Add-ons
+
+9. Open the [Developer Hub](https://addons.mozilla.org/developers/) with your
+   Mozilla account → **Submit a New Add-on** → **On this site** → upload
+   `ai-reply-hider-firefox-0.1.0.zip`.
+10. Asked whether the code is minified or bundled: answer No. If a reviewer
+    asks for source anyway, upload `ai-reply-hider-firefox-source-0.1.0.zip`.
+11. Listing: name, summary and description from LISTING.md; categories
+    Social & Communication and Privacy & Security; homepage and support
+    website from LISTING.md; license **MIT License**; paste the privacy
+    policy; upload the screenshots with their captions.
+12. Paste [REVIEWER_NOTES.md](REVIEWER_NOTES.md) into **Notes to reviewers**
+    and submit.
+
+### After approval
+
+13. Add both store links to the README and update the table above.
+
+## Sources
+
+- Chrome listing requirements (at least one 1280×800 screenshot, up to 5; the
+  440×280 small promo tile is optional): https://developer.chrome.com/docs/webstore/cws-dashboard-listing,
+  https://developer.chrome.com/docs/webstore/images
+- Chrome registration (developer agreement and one-time fee):
+  https://developer.chrome.com/docs/webstore/register
+- Chrome privacy tab fields: https://developer.chrome.com/docs/webstore/cws-dashboard-privacy
+- AMO submission and source code rules:
+  https://extensionworkshop.com/documentation/publish/submitting-an-add-on/,
+  https://extensionworkshop.com/documentation/publish/source-code-submission/

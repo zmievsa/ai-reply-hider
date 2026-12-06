@@ -1,0 +1,57 @@
+[project]
+name = "ai-reply-hider"
+version = "0.1.0"
+description = "Build, packaging and test tooling for the AI Reply Hider browser extension"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.14,<3.15"
+dependencies = ["typer>=0.17.4"]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.55.0",
+    "pytest>=9.0.0",
+    "pytest-xdist>=3.8.0",
+    "ruff>=0.12.12",
+    "ty>=0.0.1a19",
+]
+
+[project.scripts]
+ai-reply-hider = "ai_reply_hider.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.8.0,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "ai_reply_hider"
+module-root = "tooling"
+
+[tool.ruff]
+target-version = "py314"
+line-length = 120
+src = ["tooling", "tests"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = ["COM812", "CPY001", "D", "TC002", "TC003", "EM101", "EM102", "FBT001", "FBT003", "TRY003", "PLR2004", "T201"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["ANN", "ARG001", "S101", "INP001", "RUF001"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.ty.rules]
+possibly-unresolved-reference = "error"
+
+[tool.pytest.ini_options]
+addopts = "--strict-config --strict-markers"
+filterwarnings = ["error"]
+markers = [
+    "e2e: browser-level tests that load the real extension in Playwright",
+    "list_accounts(accounts): the list the fake list server returns",
+]
+testpaths = ["tests"]
+pythonpath = ["."]
