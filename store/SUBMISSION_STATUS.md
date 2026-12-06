@@ -2,7 +2,7 @@
 
 | Store | Status |
 |---|---|
-| Chrome Web Store | Not submitted: Cua upload of the zip failed (2026-12-06); Stas uploads by hand. The dashboard is signed in as zmievsa and lists RecommendLess only. The "Add new item" dialog was left open in an agent window; the zip was not uploaded. Package `ai-reply-hider-chrome-0.1.0.zip` is built and checksum-verified. |
+| Chrome Web Store | Not submitted (2026-12-06). Blocked: the Cua retry stopped at the macOS file panel because the panel exposes no accessibility Cancel element, so nothing was typed; the zip was not uploaded. Stas uploads by hand. The dashboard is signed in as zmievsa and lists RecommendLess only; the "Add new item" dialog was left open in an agent window. Package `ai-reply-hider-chrome-0.1.0.zip` is built and checksum-verified. |
 | Firefox Add-ons | Submitted 2026-12-06, awaiting review (add-on slug `ai-reply-hider-for-x`, listed on the Developer Hub as "Awaiting Review"). Homepage, support website, privacy policy, reviewer notes, categories, MIT license and four captioned screenshots are set. Source code not requested (answered No). Developer Hub: `https://addons.mozilla.org/en-US/developers/addon/ai-reply-hider-for-x/`. |
 
 Decided (2026-12-04/06): publish under Stas's own name, repository public under
