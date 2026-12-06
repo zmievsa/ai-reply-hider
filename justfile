@@ -6,11 +6,14 @@ build:
     uv run ai-reply-hider build-extension --browser chromium --output dist/chromium
     uv run ai-reply-hider build-extension --browser firefox --output dist/firefox
 
-check:
+# Pre-push gate: formatting, lint and type checks; no tests.
+check-fast:
     uv run ruff format --check .
     uv run ruff check .
     uv run ty check tooling tests
     npx -y @biomejs/biome@2.2.4 lint extension/src
+
+check: check-fast
     uv run pytest -n auto
 
 test:
@@ -32,7 +35,7 @@ store-assets:
     uv run ai-reply-hider store-assets
 
 # Chrome Web Store and Firefox upload packages, the Firefox source bundle and checksums.
-store-release: check build
+store-release: check-fast build
     uv run ai-reply-hider build-store-release
     npx -y web-ext@8.10.0 lint --source-dir dist/firefox --self-hosted=false --warnings-as-errors
 

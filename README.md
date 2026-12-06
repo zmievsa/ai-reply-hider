@@ -60,7 +60,8 @@ extension's card.
   `tests/e2e/test_engines.py` runs the content scripts in Firefox and WebKit.
 
 ```console
-just check          # ruff, ty, biome, all tests
+just check-fast     # ruff, ty, biome; no tests (pre-push gate)
+just check          # check-fast, then all tests
 just test           # tests only
 just fixtures       # regenerate tests/fixtures from demo.py
 ```
@@ -80,8 +81,9 @@ chromium firefox webkit`).
 just store-release
 ```
 
-writes `dist/store-release/` with the Chrome ZIP, the Firefox ZIP, the Firefox
-source ZIP and `SHA256SUMS`, and lints the Firefox package with `web-ext`.
+runs `just check-fast` (no tests), builds, then writes `dist/store-release/`
+with the Chrome ZIP, the Firefox ZIP, the Firefox source ZIP and `SHA256SUMS`,
+and lints the Firefox package with `web-ext`. Run `just check` before it.
 `just store-assets` renders the store screenshots and promo tile in
 `store/assets/` from a made-up demo thread. Store copy, permission
 justifications and reviewer notes are in [store/](store/); the submission
