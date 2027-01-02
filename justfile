@@ -6,6 +6,10 @@ build:
     uv run ai-reply-hider build-extension --browser chromium --output dist/chromium
     uv run ai-reply-hider build-extension --browser firefox --output dist/firefox
 
+# Builds the extension and reloads it in the owner's own Chrome, where dist/chromium is loaded unpacked.
+reload: build
+    ~/.agents/scripts/reload-chrome-extensions "AI Reply Hider"
+
 # Pre-push gate: formatting, lint and type checks; no tests.
 check-fast:
     uv run ruff format --check .
